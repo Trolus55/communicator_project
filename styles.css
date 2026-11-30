@@ -1,0 +1,17 @@
+:root {
+  --primary-dark: #0B3A5B;
+  --primary: #1565A8;
+  --primary-light: #6FA8DC;
+  --ice-deep: #A9D4EA;
+  --ice: #D6EEF9;
+  --ice-light: #eef7fc;
+  --aurora-dark: #0e7a55;
+  --aurora: #2bd99f;
+  --aurora-light: #d9f8ec;
+  --red-alert: #c8344b;
+  --red-light-alert: #fce3e7;
+  --ink: #0f2a3f;
+  --muted: #4a6578;
+  --snow: #f6fafc;
+  --white: #ffffff;
+}
