@@ -3,7 +3,27 @@ body {
 }
 
 .ballon {
-  display: flex;
-  max-width: 50px;
-  background: #0B3A5B;
+  height: 100%;
+  width: 50px;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  background-color: #0B3A5B;
+  overflow-x: hidden;
+  padding-top: 20px;
 }
+
+.ballon a {
+  padding: 6px 8px 6px 6px;
+  text-decoration: none;
+  font-size: 25px;
+  color: white;
+  display: block;
+  border-radius: 16px;
+}
+
+.ballon a:hover{
+    color: black;
+}
+
