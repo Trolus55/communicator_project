@@ -1,3 +1,9 @@
 body {
     background-color: red;
 }
+
+.ballon {
+  display: flex;
+  max-width: 50px;
+  background: #0B3A5B;
+}
