@@ -17,28 +17,35 @@
 }
  /*main*/
 .ballon {
-  height: 100%;
-  width: 50px;
-  position: fixed;
-  z-index: 1;
-  top: 0;
-  left: 0;
-  background-color: var(--primary-dark);
-  overflow-x: hidden;
-  padding-top: 20px;
+    display: flex;
+    align-content: center;
+    height: 100%;
+    width: 60px;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    background-color: var(--primary-dark);
+    overflow-x: hidden;
+    padding-top: 20px;
 }
 
 .ballon a {
-  padding: 6px 8px 6px 6px;
-  text-decoration: none;
-  font-size: 25px;
-  color: white;
-  display: block;
-  border-radius: 16px;
+    padding: 6px 8px 6px 6px;
+    text-decoration: none;
+    font-size: 25px;
+    color: white;
+    display: block;
+    border-radius: 16px;
 }
 
 .ballon a:hover{
     color: black;
+}
+
+.a1 .a2 .a3{
+    padding: 6px;
+
 }
 /* Login page */
 
